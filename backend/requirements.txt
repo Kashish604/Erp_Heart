@@ -1,0 +1,29 @@
+# HeartPredict Backend Dependencies
+# Python 3.10+ required
+
+# Web Framework
+Flask==3.0.0
+werkzeug==3.0.1
+
+# Database & ORM
+flask-sqlalchemy==3.1.1
+
+# Authentication & Security
+flask-jwt-extended==4.6.0
+
+# CORS Support
+flask-cors==4.0.0
+
+# Environment Variables
+python-dotenv==1.0.0
+
+# Machine Learning
+scikit-learn==1.0.2
+numpy==1.22.4
+pandas==1.3.5
+joblib==1.1.0
+
+# Note: Model compatibility
+# - scikit-learn 1.0.2 and numpy 1.22.4 are required for model compatibility
+# - Models were pickled with these versions
+# - Do not upgrade without retraining models
